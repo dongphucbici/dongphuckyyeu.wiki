@@ -1,4 +1,4 @@
-[Đồng phục kỷ yếu](https://github.com/dongphucbici/Dongphuctapde/wiki/L%E1%BB%B1a-Ch%E1%BB%8Dn-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-K%E1%BB%B7-Y%E1%BA%BFu-Cho-Ng%C3%A0y-Ch%E1%BB%A5p-H%C3%ACnh-Th%C3%AAm-%C3%9D-Ngh%C4%A9a) là nhân tố không thể thiếu khi nhắc đến việc chụp kỷ yếu. Đọc ngay những nội dung chia sẻ dưới đây để có thêm thông tin hữu ích cho mình bạn nhé!
+[Đồng phục kỷ yếu](https://github.com/dongphucbici/dongphuckyyeu/wiki/HomeL%E1%BB%B1a-Ch%E1%BB%8Dn-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-K%E1%BB%B7-Y%E1%BA%BFu-Cho-Ng%C3%A0y-Ch%E1%BB%A5p-H%C3%ACnh-Th%C3%AAm-%C3%9D-Ngh%C4%A9a) là nhân tố không thể thiếu khi nhắc đến việc chụp kỷ yếu. Đọc ngay những nội dung chia sẻ dưới đây để có thêm thông tin hữu ích cho mình bạn nhé!
 
 ## Các Loại Đồng Phụp Chụp Kỷ Yếu Phổ Biến Nhất
 ✓ Trào lưu kỷ yếu xuất hiện và ngày càng trở nên quen thuộc với tất cả mọi người. Đây là một hình thức giúp lưu giữ tất cả những kỷ niệm, những giây phút tươi đẹp hay những khoảnh khắc đáng nhớ thông qua những bức hình.
